@@ -13,7 +13,7 @@
       </a>
 
       <!-- Desktop Navigation -->
-      <nav class="hidden md:flex space-x-8 items-center">
+      <nav class="hidden lg:flex gap-x-4 xl:gap-x-8 items-center">
         <!-- Courses Dropdown -->
         <div class="relative pb-2" (mouseenter)="isCoursesMenuOpen.set(true)"
           (mouseleave)="isCoursesMenuOpen.set(false)">
@@ -46,6 +46,8 @@
         <a (click)="navigateToHomeAndScroll('faq')"
           class="text-gray-600 hover:text-blue-950 font-medium transition-colors cursor-pointer">{{ t().HEADER.NAV.FAQ
           }}</a>
+        <a [href]="'assets/comunidad/camiseta.html?lang=' + language()"
+          class="whitespace-nowrap rounded-sm text-gray-600 hover:text-blue-950 font-medium transition-colors focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-4">Merchandising</a>
         <div class="flex items-center gap-4">
           <button (click)="useLanguage('ca')" class="font-semibold" [class.text-blue-950]="language() === 'ca'"
             [class.text-gray-500]="language() !== 'ca'">CA</button>
@@ -59,7 +61,7 @@
       </nav>
 
       <!-- Mobile Menu Button -->
-      <button (click)="toggleMobileMenu()" class="md:hidden text-gray-700 hover:text-blue-950 focus:outline-none">
+      <button (click)="toggleMobileMenu()" class="lg:hidden text-gray-700 hover:text-blue-950 focus:outline-none">
         @if (!isMobileMenuOpen()) {
         <svg class="w-6 h-6" xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="1.5"
           stroke="currentColor">
@@ -76,12 +78,12 @@
   </header>
 
   <!-- Mobile Navigation Menu -->
-  <div class="md:hidden fixed top-0 left-0 w-full h-full bg-black/50 z-40 transition-opacity duration-300"
+  <div class="lg:hidden fixed top-0 left-0 w-full h-full bg-black/50 z-40 transition-opacity duration-300"
     [class.opacity-100]="isMobileMenuOpen()" [class.opacity-0]="!isMobileMenuOpen()"
     [class.pointer-events-auto]="isMobileMenuOpen()" [class.pointer-events-none]="!isMobileMenuOpen()"
     (click)="toggleMobileMenu()"></div>
   <nav
-    class="md:hidden fixed top-0 right-0 h-full w-64 bg-white shadow-lg z-50 transform transition-transform duration-300 ease-in-out"
+    class="lg:hidden fixed top-0 right-0 h-full w-64 overflow-y-auto bg-white shadow-lg z-50 transform transition-transform duration-300 ease-in-out"
     [class.translate-x-0]="isMobileMenuOpen()" [class.translate-x-full]="!isMobileMenuOpen()">
     <div class="p-8 flex flex-col space-y-2 pt-24">
       <!-- Mobile Courses Dropdown -->
@@ -114,6 +116,8 @@
         class="text-gray-700 hover:text-blue-950 text-lg font-medium cursor-pointer py-2">{{ t().HEADER.NAV.TEAM }}</a>
       <a (click)="navigateToHomeAndScroll('faq')"
         class="text-gray-700 hover:text-blue-950 text-lg font-medium cursor-pointer py-2">{{ t().HEADER.NAV.FAQ }}</a>
+      <a [href]="'assets/comunidad/camiseta.html?lang=' + language()" (click)="closeMenus()"
+        class="rounded-sm text-gray-700 hover:text-blue-950 text-lg font-medium py-2 focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-4">Merchandising</a>
       <a (click)="navigateToHomeAndScroll('contact')"
         class="text-gray-700 hover:text-blue-950 text-lg font-medium cursor-pointer py-2">{{ t().HEADER.NAV.CONTACT
         }}</a>
