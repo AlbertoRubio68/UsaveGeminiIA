@@ -229,6 +229,20 @@
     </div>
 </section>
 
+<!-- Community pilot; no checkout or tracking -->
+<section id="camiseta" class="py-12 bg-slate-100 scroll-mt-24" aria-labelledby="camiseta-titulo">
+    <div class="container mx-auto px-6">
+        <div class="max-w-5xl mx-auto rounded-2xl border border-slate-200 bg-white p-6 sm:p-8 flex flex-col gap-5 sm:flex-row sm:items-center sm:justify-between">
+            <div>
+                <p class="text-sm font-bold uppercase tracking-widest text-red-700">{{ translationService.language() === 'ca' ? 'Comunitat USAVE' : 'Comunidad USAVE' }}</p>
+                <h2 id="camiseta-titulo" class="mt-2 text-2xl font-bold text-blue-950">{{ translationService.language() === 'ca' ? 'La samarreta USAVE' : 'La camiseta USAVE' }}</h2>
+                <p class="mt-2 text-gray-700">{{ translationService.language() === 'ca' ? 'El disseny original en blau marí. T’interessaria la primera tirada?' : 'El diseño original en azul marino. ¿Te interesaría la primera tirada?' }}</p>
+            </div>
+            <a [href]="'assets/comunidad/camiseta.html?lang=' + translationService.language()" class="shrink-0 rounded-full border border-blue-950 px-5 py-3 text-center font-semibold text-blue-950 hover:bg-blue-950 hover:text-white focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-4">{{ translationService.language() === 'ca' ? 'Veure la samarreta' : 'Ver la camiseta' }}</a>
+        </div>
+    </div>
+</section>
+
 <!-- Contact Section -->
 <section id="contact" class="py-20 bg-gray-50">
     <div class="container mx-auto px-6 text-center">
