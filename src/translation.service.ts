@@ -2,6 +2,11 @@ import { Injectable, signal, computed } from '@angular/core';
 
 const allTranslations = {
     ca: {
+        "DENTAL": {
+            "TITLE": "Clíniques dentals",
+            "DESCRIPTION": "Formació SVB + DEA i simulacre d'urgències al vostre gabinet.",
+            "URL": "/cliniques-dentals.html"
+        },
         "HEADER": {
             "TITLE": "uSave Formació",
             "NAV": {
@@ -228,6 +233,11 @@ const allTranslations = {
         }
     },
     es: {
+        "DENTAL": {
+            "TITLE": "Clínicas dentales",
+            "DESCRIPTION": "Formación SVB + DEA y simulacro de urgencias en tu gabinete.",
+            "URL": "/clinicas-dentales.html"
+        },
         "HEADER": {
             "TITLE": "uSave Formació",
             "NAV": {

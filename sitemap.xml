@@ -1,8 +1,20 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">
   <url>
     <loc>https://usaveformacio.es/</loc>
     <priority>1.00</priority>
     <changefreq>monthly</changefreq>
+  </url>
+  <url>
+    <loc>https://usaveformacio.es/clinicas-dentales.html</loc>
+    <xhtml:link rel="alternate" hreflang="es" href="https://usaveformacio.es/clinicas-dentales.html"/>
+    <xhtml:link rel="alternate" hreflang="ca" href="https://usaveformacio.es/cliniques-dentals.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://usaveformacio.es/clinicas-dentales.html"/>
+  </url>
+  <url>
+    <loc>https://usaveformacio.es/cliniques-dentals.html</loc>
+    <xhtml:link rel="alternate" hreflang="es" href="https://usaveformacio.es/clinicas-dentales.html"/>
+    <xhtml:link rel="alternate" hreflang="ca" href="https://usaveformacio.es/cliniques-dentals.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://usaveformacio.es/clinicas-dentales.html"/>
   </url>
 </urlset>

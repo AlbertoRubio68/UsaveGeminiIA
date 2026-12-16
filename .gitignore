@@ -22,3 +22,6 @@ dist-ssr
 *.njsproj
 *.sln
 *.sw?
+
+# Generated dental landing pages and their Tailwind utilities
+/src/dental/generated/

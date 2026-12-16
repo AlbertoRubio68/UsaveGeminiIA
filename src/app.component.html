@@ -46,6 +46,8 @@
         <a (click)="navigateToHomeAndScroll('faq')"
           class="text-gray-600 hover:text-blue-950 font-medium transition-colors cursor-pointer">{{ t().HEADER.NAV.FAQ
           }}</a>
+        <a [href]="t().DENTAL.URL"
+          class="whitespace-nowrap rounded-sm text-gray-600 hover:text-blue-950 font-medium transition-colors focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-4">{{ t().DENTAL.TITLE }}</a>
         <a [href]="'assets/comunidad/camiseta.html?lang=' + language()"
           class="whitespace-nowrap rounded-sm text-gray-600 hover:text-blue-950 font-medium transition-colors focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-4">Merchandising</a>
         <div class="flex items-center gap-4">
@@ -116,6 +118,8 @@
         class="text-gray-700 hover:text-blue-950 text-lg font-medium cursor-pointer py-2">{{ t().HEADER.NAV.TEAM }}</a>
       <a (click)="navigateToHomeAndScroll('faq')"
         class="text-gray-700 hover:text-blue-950 text-lg font-medium cursor-pointer py-2">{{ t().HEADER.NAV.FAQ }}</a>
+      <a [href]="t().DENTAL.URL" (click)="closeMenus()"
+        class="rounded-sm text-gray-700 hover:text-blue-950 text-lg font-medium py-2 focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-4">{{ t().DENTAL.TITLE }}</a>
       <a [href]="'assets/comunidad/camiseta.html?lang=' + language()" (click)="closeMenus()"
         class="rounded-sm text-gray-700 hover:text-blue-950 text-lg font-medium py-2 focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-4">Merchandising</a>
       <a (click)="navigateToHomeAndScroll('contact')"
@@ -141,6 +145,8 @@
   <!-- Footer -->
   <footer class="bg-blue-950 text-white py-6">
     <div class="container mx-auto px-6 text-center">
+      <p class="mb-3"><a [href]="t().DENTAL.URL"
+          class="font-semibold underline hover:text-red-300 focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-4">{{ t().DENTAL.TITLE }}</a></p>
       <p class="mb-3"><a href="https://www.instagram.com/usave.community/" target="_blank" rel="noopener noreferrer" class="font-semibold underline hover:text-red-300">Instagram · @usave.community</a></p>
       <p>&copy; {{ currentYear }} uSave Formació. {{ t().FOOTER.COPYRIGHT }}</p>
     </div>

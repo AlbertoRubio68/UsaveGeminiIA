@@ -32,13 +32,18 @@
 <section class="py-12 bg-white">
     <div class="container mx-auto px-6">
         <h2 class="text-2xl md:text-3xl font-bold text-center text-gray-900">{{ t().CONVERSION.AUDIENCE_TITLE }}</h2>
-        <div class="mt-8 grid grid-cols-1 md:grid-cols-3 gap-5 max-w-5xl mx-auto">
+        <div class="mt-8 grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-5 max-w-5xl mx-auto">
             @for (audience of t().CONVERSION.AUDIENCES; track audience.title) {
             <div class="rounded-xl border border-gray-200 p-6 text-center shadow-sm">
                 <h3 class="text-lg font-bold text-gray-900">{{ audience.title }}</h3>
                 <p class="mt-2 text-gray-600 leading-relaxed">{{ audience.description }}</p>
             </div>
             }
+            <a [href]="t().DENTAL.URL"
+                class="rounded-xl border border-red-200 bg-red-50/50 p-6 text-center shadow-sm hover:border-red-600 focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-red-600">
+                <h3 class="text-lg font-bold text-blue-950 underline decoration-red-600 underline-offset-4">{{ t().DENTAL.TITLE }}</h3>
+                <p class="mt-2 text-gray-700 leading-relaxed">{{ t().DENTAL.DESCRIPTION }}</p>
+            </a>
         </div>
     </div>
 </section>
