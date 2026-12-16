@@ -1,0 +1,45 @@
+.dental-portrait {
+  width: 100%;
+  aspect-ratio: 4 / 5;
+  object-fit: cover;
+  object-position: 50% 18%;
+  background: #fff;
+  border: 0;
+  box-shadow: none;
+  border-radius: 0;
+}
+
+/* Non-destructive cutout of the existing Xavier portrait at the 4:5 crop.
+ * Marc and Albert's originals already have white backgrounds. */
+.dental-portrait-xavier {
+  clip-path: polygon(16% 100%, 13% 88%, 10% 72%, 9.3% 64%, 10.7% 60%, 14% 53%, 23% 49%, 36% 44%, 38.3% 40%, 38% 35%, 34% 30%, 34% 23%, 32.2% 17%, 34% 13%, 36% 11%, 41% 7.5%, 48% 6%, 55% 7.3%, 60% 10.3%, 64.5% 15%, 62.4% 22%, 63.5% 28.5%, 60.7% 33.5%, 57.9% 39%, 58.7% 44.5%, 70% 48%, 80% 51%, 84% 56%, 85.5% 63%, 88% 70%, 90.2% 76%, 88.8% 88%, 88% 92%, 84% 95%, 75% 95.8%, 75% 100%);
+  clip-path: shape(
+    from 16% 100%,
+    curve to 9.3% 64% with 13% 88% / 10% 70%,
+    curve to 14% 53% with 9% 60% / 11% 56%,
+    curve to 36% 44% with 19% 46% / 31% 46%,
+    curve to 38.3% 40% with 38% 43% / 38.3% 42%,
+    curve to 34% 30% with 38.5% 35% / 35.5% 32%,
+    curve to 34% 23% with 33.5% 28% / 33% 24%,
+    curve to 32.2% 17% with 32.5% 20% / 32.5% 19%,
+    curve to 36% 11% with 31.7% 15% / 33% 12.5%,
+    curve to 41% 7.5% with 37% 9% / 38.5% 8.5%,
+    curve to 48% 6% with 42.8% 6.3% / 45% 6%,
+    curve to 55% 7.3% with 50% 5.8% / 53% 6.5%,
+    curve to 60% 10.3% with 57% 8.3% / 57.8% 9.5%,
+    curve to 64.5% 15% with 62.5% 11.5% / 64% 13%,
+    curve to 62.4% 22% with 65% 17% / 63% 19.5%,
+    curve to 63.5% 28.5% with 62.3% 23% / 63.7% 27%,
+    curve to 60.7% 33.5% with 63.2% 30% / 61.2% 31.5%,
+    curve to 57.9% 39% with 60.5% 36% / 58.2% 37.5%,
+    curve to 58.7% 44.5% with 57.8% 42% / 57.8% 43.8%,
+    curve to 80% 51% with 66% 46% / 75% 48%,
+    curve to 85.5% 63% with 84.5% 54% / 85% 58.5%,
+    curve to 90.2% 76% with 86.5% 67% / 90% 72%,
+    curve to 88.8% 88% with 90.5% 79% / 88.2% 82%,
+    curve to 84% 95% with 89% 92% / 88% 94%,
+    curve to 75% 95.8% with 81% 96% / 77.5% 96%,
+    line to 75% 100%,
+    close
+  );
+}
