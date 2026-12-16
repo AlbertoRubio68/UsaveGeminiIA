@@ -17,10 +17,11 @@ const styles = await compile('@import "tailwindcss";', {
     return {path: file, base: path.dirname(file), content: await readFile(file, 'utf8')};
   },
 });
+const portraitStyles = await readFile(path.join(root, 'src/dental/portraits.css'), 'utf8');
 const utilities = new Set(pages.flatMap(([,html]) =>
   [...html.matchAll(/\bclass="([^"]+)"/g)].flatMap(([,classes]) => classes.split(/\s+/))));
 await mkdir(path.join(output, 'assets'), {recursive: true});
 await Promise.all([
   ...pages.map(([name, page]) => writeFile(path.join(output, name), page)),
-  writeFile(path.join(output, 'assets/dental.css'), styles.build([...utilities].sort())),
+  writeFile(path.join(output, 'assets/dental.css'), styles.build([...utilities].sort()) + '\n' + portraitStyles),
 ]);
