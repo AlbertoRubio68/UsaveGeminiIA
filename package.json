@@ -4,10 +4,13 @@
   "version": "0.0.0",
   "type": "module",
   "scripts": {
+    "predev": "node scripts/build-dental.mjs",
     "dev": "ng serve",
+    "prebuild": "node scripts/build-dental.mjs",
     "build": "ng build",
+    "prepreview": "node scripts/build-dental.mjs",
     "preview": "ng serve --configuration=production",
-    "predeploy": "ng build --configuration=production --output-path dist",
+    "predeploy": "npm run build -- --configuration=production --output-path dist",
     "deploy": "gh-pages -d dist/browser/"
   },
   "dependencies": {
