@@ -23,7 +23,7 @@ export const content = {
     simulationText: 'No es lo mismo entrenar en un aula que hacerlo entre el sillón, el equipo de aspiración y la puerta por la que tiene que entrar la ambulancia. Por eso la formación se hace en vuestra clínica, con los espacios y los recorridos reales.',
     simulationAlt: 'Un instructor de USAVE practica ventilaciones con un maniquí de reanimación en un curso',
     simulationPoints: ['Todo el equipo participa, incluida recepción.', 'Roles asignados y ensayados.', 'Llevamos maniquíes y DEA de entrenamiento.', 'Sin cerrar la clínica: adaptamos el horario a vuestra agenda.'],
-    packages: 'Precios claros, sin sorpresas por persona',
+    packages: 'Precios claros, sin sorpresas',
     packagesIntro: 'Paquetes para grupos de hasta 8 personas en vuestra clínica. Si vuestro equipo es mayor, os preparamos un presupuesto con los instructores que hagan falta.',
     from: 'Desde', recommended: 'Recomendado', custom: 'A medida', ask: 'Consultar por WhatsApp',
     plans: [
@@ -89,7 +89,7 @@ export const content = {
     simulationText: "No és el mateix entrenar en una aula que fer-ho entre la butaca, l'equip d'aspiració i la porta per on ha d'entrar l'ambulància. Per això la formació es fa a la vostra clínica, amb els espais i els recorreguts reals.",
     simulationAlt: 'Un instructor d’USAVE practica ventilacions amb un maniquí de reanimació en un curs',
     simulationPoints: ["Tot l'equip hi participa, inclosa recepció.", 'Rols assignats i assajats.', "Portem maniquins i DEA d'entrenament.", "Sense tancar la clínica: adaptem l'horari a la vostra agenda."],
-    packages: 'Preus clars, sense sorpreses per persona',
+    packages: 'Preus clars, sense sorpreses',
     packagesIntro: "Paquets per a grups de fins a 8 persones a la vostra clínica. Si l'equip és més gran, us preparem un pressupost amb els instructors que calguin.",
     from: 'Des de', recommended: 'Recomanat', custom: 'A mida', ask: 'Consulta per WhatsApp',
     plans: [
