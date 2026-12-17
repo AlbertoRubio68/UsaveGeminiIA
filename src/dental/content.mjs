@@ -27,8 +27,8 @@ export const content = {
     packagesIntro: 'Paquetes para grupos de hasta 8 personas en vuestra clínica. Si vuestro equipo es mayor, os preparamos un presupuesto con los instructores que hagan falta.',
     from: 'Desde', recommended: 'Recomendado', custom: 'A medida', ask: 'Consultar por WhatsApp',
     plans: [
-      ['Equipo preparado', ['Curso oficial SVB + DEA en vuestra clínica.', 'Certificado oficial ERC para cada participante.', 'Escenarios propios de la clínica dental.', 'Grupo hasta 8.', 'Gestión directa FUNDAE incluida.']],
-      ['Simulacro dental', ['Todo lo del paquete Equipo preparado.', 'Simulacro de urgencia en vuestra clínica.', 'Roles definidos para todo el equipo, incluida recepción.', 'Protocolo de actuación e informe de mejoras.', 'Grupo hasta 8.', 'Gestión directa FUNDAE incluida.']],
+      ['Equipo preparado', ['6 horas de curso oficial.', 'Curso oficial SVB + DEA en vuestra clínica.', 'Certificado oficial ERC para cada participante.', 'Escenarios propios de la clínica dental.', 'Grupo hasta 8.', 'Gestión directa FUNDAE incluida.']],
+      ['Simulacro dental', ['8 horas totales: 6 h de curso oficial + 2 h de simulacro en la clínica.', 'Todo lo del paquete Equipo preparado.', 'Simulacro de urgencia en vuestra clínica.', 'Roles definidos para todo el equipo, incluida recepción.', 'Protocolo de actuación e informe de mejoras.', 'Grupo hasta 8.', 'Gestión directa FUNDAE incluida.']],
       ['Plan anual', ['Reciclaje periódico.', 'Simulacros de seguimiento.', 'Formación de nuevas incorporaciones.', 'Recordatorio de caducidades.', 'Gestión directa FUNDAE incluida.']],
     ],
     fundae: ['Bonificable por FUNDAE, y lo gestionamos nosotros', 'Nos encargamos directamente de los trámites para que podáis aplicar el crédito de formación de vuestra clínica. La bonificación depende del crédito disponible y de los requisitos de cada empresa. No prometemos coste cero: en la revisión gratuita os indicamos cuánto podríais bonificar.'],
@@ -93,8 +93,8 @@ export const content = {
     packagesIntro: "Paquets per a grups de fins a 8 persones a la vostra clínica. Si l'equip és més gran, us preparem un pressupost amb els instructors que calguin.",
     from: 'Des de', recommended: 'Recomanat', custom: 'A mida', ask: 'Consulta per WhatsApp',
     plans: [
-      ['Equip preparat', ['Curs oficial SVB + DEA a la vostra clínica.', 'Certificat oficial ERC per a cada participant.', 'Escenaris propis de la clínica dental.', 'Grup de fins a 8.', 'Gestió directa FUNDAE inclosa.']],
-      ['Simulacre dental', ['Tot el del paquet Equip preparat.', "Simulacre d'urgència a la vostra clínica.", 'Rols definits per a tot l’equip, inclosa recepció.', "Protocol d'actuació i informe de millores.", 'Grup de fins a 8.', 'Gestió directa FUNDAE inclosa.']],
+      ['Equip preparat', ['6 hores de curs oficial.', 'Curs oficial SVB + DEA a la vostra clínica.', 'Certificat oficial ERC per a cada participant.', 'Escenaris propis de la clínica dental.', 'Grup de fins a 8.', 'Gestió directa FUNDAE inclosa.']],
+      ['Simulacre dental', ['8 hores totals: 6 h de curs oficial + 2 h de simulacre a la clínica.', 'Tot el del paquet Equip preparat.', "Simulacre d'urgència a la vostra clínica.", 'Rols definits per a tot l’equip, inclosa recepció.', "Protocol d'actuació i informe de millores.", 'Grup de fins a 8.', 'Gestió directa FUNDAE inclosa.']],
       ['Pla anual', ['Reciclatge periòdic.', 'Simulacres de seguiment.', 'Formació de noves incorporacions.', 'Recordatori de caducitats.', 'Gestió directa FUNDAE inclosa.']],
     ],
     fundae: ['Bonificable per FUNDAE, i ho gestionem nosaltres', "Ens encarreguem dels tràmits. La bonificació depèn del crèdit disponible i dels requisits de cada empresa. No prometem cost zero: en la revisió gratuïta us indiquem quant podríeu bonificar."],
