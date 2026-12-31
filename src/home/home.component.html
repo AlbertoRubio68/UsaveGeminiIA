@@ -67,6 +67,22 @@
             </div>
             }
         </div>
+        <!-- Google reviews: verified snapshot; the Google Maps link shows current reviews. -->
+        <div id="google-reviews" class="mt-8 max-w-5xl mx-auto rounded-xl border border-gray-200 bg-white p-6 md:p-8 shadow-sm flex flex-col md:flex-row items-center md:items-start justify-between gap-6 text-center md:text-left">
+            <div class="min-w-0">
+                <h3 class="text-xl md:text-2xl font-bold text-blue-950">{{ t().GOOGLE_REVIEWS.TITLE }}</h3>
+                <div class="mt-2 flex flex-wrap items-center justify-center md:justify-start gap-x-3 gap-y-1">
+                    <span class="text-amber-600 text-xl tracking-wider" aria-hidden="true">★★★★★</span>
+                    <span class="text-xl font-bold text-blue-950">{{ t().GOOGLE_REVIEWS.RATING }}</span>
+                    <span class="text-sm text-gray-600">{{ t().GOOGLE_REVIEWS.COUNT }}</span>
+                </div>
+                <p class="mt-2 text-sm text-gray-600">{{ t().GOOGLE_REVIEWS.DATE }}</p>
+            </div>
+            <a href="https://www.google.com/maps?cid=15083295575321842455" target="_blank" rel="noopener noreferrer"
+                class="inline-flex items-center justify-center min-h-12 rounded-full border border-blue-950 px-6 py-3 text-blue-950 font-semibold hover:bg-blue-950 hover:text-white focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-blue-950">
+                {{ t().GOOGLE_REVIEWS.CTA }} <span class="ml-2" aria-hidden="true">↗</span>
+            </a>
+        </div>
     </div>
 </section>
 

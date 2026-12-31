@@ -37,6 +37,13 @@ const allTranslations = {
             ],
             "CONTACT_REASSURANCE": "Explica'ns què necessiteu i us prepararem una proposta a mida."
         },
+        "GOOGLE_REVIEWS": {
+            "TITLE": "Què opinen de nosaltres a Google?",
+            "RATING": "5,0/5",
+            "COUNT": "5 ressenyes",
+            "DATE": "Valoració consultada el 31/12/2026. A Google trobaràs les ressenyes actualitzades.",
+            "CTA": "Llegir les ressenyes a Google"
+        },
         "CLIENTS": {
             "EYEBROW": "Experiència sobre el terreny",
             "TITLE": "Entitats que han confiat en nosaltres",
@@ -267,6 +274,13 @@ const allTranslations = {
                 { "title": "Centros educativos", "description": "Sesiones prácticas y adaptadas para docentes, alumnado y personal." }
             ],
             "CONTACT_REASSURANCE": "Cuéntanos qué necesitáis y os prepararemos una propuesta a medida."
+        },
+        "GOOGLE_REVIEWS": {
+            "TITLE": "¿Qué opinan de nosotros en Google?",
+            "RATING": "5,0/5",
+            "COUNT": "5 reseñas",
+            "DATE": "Valoración consultada el 31/12/2026. En Google encontrarás las reseñas actualizadas.",
+            "CTA": "Leer las reseñas en Google"
         },
         "CLIENTS": {
             "EYEBROW": "Experiencia sobre el terreno",
